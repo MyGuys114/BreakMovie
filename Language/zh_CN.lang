@@ -1,0 +1,215 @@
+; Language/zh_CN.lang -- 简体中文
+; UTF-8 无 BOM、LF 行尾；一行一个键，注释独占一行，禁止行内注释
+; 键名与 en.lang 对应；缺少的键按回退链显示英文
+
+[meta]
+language = zh_CN
+name = 简体中文
+version = 1
+fallback = en
+
+[ui]
+; 文件菜单与窗口标题区
+file = 文件
+new = 新建
+open = 打开
+import = 导入
+export = 导出
+save = 保存
+save_as = 另存为
+close = 关闭
+exit = 退出
+recent_project = 最近打开
+recent_empty = （空）
+; 编辑菜单
+edit = 编辑
+copy = 复制
+paste = 粘贴
+cut = 剪切
+delete = 删除
+split = 分割
+; 视图菜单
+view = 视图
+assets = 素材
+preview = 预览
+properties = 属性
+timeline = 时间线
+reset_layout = 恢复默认布局
+; 工具菜单与帮助菜单
+utility = 工具
+plugin = 插件
+script = 脚本
+help = 帮助
+about_title = 关于 BakerMovie
+how_to_use = 使用方法
+; 素材面板标签页
+media = 媒体
+effects = 特效
+transitions = 转场
+others = 其他
+; 预览面板
+previous_frame = 上一帧
+play_pause = 播放 / 暂停
+next_frame = 下一帧
+time_zero = 00:00:00 / 00:00:00
+; 属性面板
+effect = 特效
+no_media_selected = 未选择媒体
+; 轨道默认名与轨道头按钮
+track = 轨道 {0}
+track_hide = 隐
+track_lock = 锁
+track_mute = 静
+; 旧单文件界面里 translate() 用到的两条
+ready = 就绪
+track_selected = 已选择轨道 {0}
+; 状态栏与代码填充的标签
+status_ready = 就绪
+status_loaded = 已载入：{name}
+status_track_selected = 已选择轨道 {number}
+media_info = {name}  |  {width}x{height}  |  {fps:.2f} fps
+time_text = {current} / {total}
+frames_text = {current} 帧 / {total} 帧
+status_saved = 已保存：{name}
+status_opened = 已打开：{name}
+; 设置入口与切换语言提示
+settings = 设置
+status_language_changed = 界面语言已切换为 {name}
+status_exported = 已导出 {name}，共 {frames} 帧
+status_export_cancelled = 导出已取消，进度已保留
+status_new_project = 已创建新工程
+status_assets_removed = 已从素材库移除 {count} 条
+status_new_workspace = 已创建工作区：{name}
+
+[menu]
+; 右键菜单（时间线片段 / 轨道头 / 标尺与空白 / 素材列表）
+select_none = 取消选择
+undo = 撤销
+redo = 重做
+rename_track = 重命名轨道
+track_move_up = 上移轨道
+track_move_down = 下移轨道
+track_insert_above = 在上方插入轨道
+track_insert_below = 在下方插入轨道
+track_remove = 删除该轨道
+mute_track = 静音轨道
+unmute_track = 取消静音
+hide_track = 隐藏轨道
+show_track = 显示轨道
+lock_track = 锁定轨道
+unlock_track = 解锁轨道
+marker_add = 在播放头处添加标记点
+marker_rename = 重命名标记点…
+marker_remove = 删除该标记点
+marker_remove_nearest = 删除最近的标记点
+work_start = 将工作区起点设为播放头
+work_end = 将工作区终点设为播放头
+work_clear = 清除工作区
+clip_placeholder = 在此处添加占位片段
+asset_import = 导入媒体…
+asset_remove_selected = 从素材库移除所选素材
+asset_to_timeline = 添加到时间线
+asset_preview = 预览
+asset_reveal = 打开所在文件夹
+asset_remove = 从素材库移除
+
+[dialog]
+about_title = 关于 BakerMovie
+credits = 2025 - 2026
+import_media = 导入媒体
+filter_video = 视频与音频 (*.mp4 *.avi *.mkv *.mov *.webm *.wav *.mp3 *.flac *.ogg *.m4a *.aac)
+filter_all = 所有文件 (*)
+save_project = 保存工程
+open_project = 打开工程
+filter_project = BakerMovie 工程 (*.bkmpj)
+export_media = 导出视频
+filter_export = MP4 视频 (*.mp4)
+export_progress = 正在导出 {done} / {total}
+export_cancelling = 正在取消…
+settings_title = 设置
+cancel = 取消
+ok = 确定
+error_title = 发生错误
+error_oops = 操作未能完成
+copy_details = 复制详情
+copied = 已复制
+marker_rename_title = 重命名标记点
+marker_rename_prompt = 标记点名称（留空表示不命名）
+exporting = 导出中…
+audio_quality = 音频质量
+audio_high = 高 · 192 kbps
+audio_medium = 中 · 128 kbps
+audio_low = 低 · 96 kbps
+advanced_todo = 高级设置（尚未实现）
+language_popup_title = 界面语言
+language_popup_text = 系统语言为 {locale}，该语言尚无翻译，界面当前使用英文。\n更改方法：在「文件 > 设置 > 界面」中选择语言。
+new_title = 新建
+new_project = 新建工程（将清空时间线）
+new_workspace = 新建工作区
+new_location = 位置
+new_browse = 选择文件夹…
+new_folder_name = 文件夹名
+new_hint = 当前工作区：{path}
+render_title = 导出设置
+render_output = 输出
+render_browse = 浏览…
+render_quality = 质量
+render_width = 宽度
+render_height = 高度
+render_fps = 帧率
+render_format = 格式
+render_audio = 音频
+render_estimate = 将导出 {frames} 帧，约 {seconds:.1f} 秒
+render_bad_size = 宽度、高度与帧率必须为正整数\n原因：三项中有一项不是正整数\n处理：填入不小于 1 的整数后重新导出
+render_bad_quality = 质量须在 0 到 100 之间
+plugin_empty = 该文件夹中没有文件
+plugin_scan = 重新扫描
+plugin_open = 打开文件夹
+plugin_close = 关闭
+
+[error]
+open_media_failed = 无法打开 {name}\n原因：{reason}\n处理：检查文件是否仍存在，以及是否为 BakerMovie 可解码的视频
+decoder_missing = 视频解码器不可用，预览与导入已停用\n原因：{reason}\n处理：运行 ffmpeg_bridge/build_dll.bat 重新构建，或使用自带解码器文件的发布包
+import_media_failed = 无法添加 {name}\n原因：{reason}\n处理：选择存在且可读的视频文件
+no_frame = 该文件没有可解码的视频帧
+bad_frame = 解码得到的帧尺寸不可用
+save_project_failed = 工程未能保存\n原因：{reason}\n处理：选择可写入的文件夹后重新保存。时间线内容仍保留在内存中
+open_project_failed = 工程未能打开\n原因：{reason}\n处理：确认该文件是由当前或更新版本的 BakerMovie 保存的工程
+new_workspace_failed = 工作区未能创建\n原因：{reason}\n处理：选择可写入的文件夹后重试
+new_no_location = 尚未选择位置\n原因：位置为空，或该文件夹不存在\n处理：点击「选择文件夹…」按钮，选择一个已存在的文件夹
+export_failed = 视频未能导出\n原因：{reason}\n处理：确认输出文件夹可写入后重新导出。进度已保留，下次从停止处继续
+
+[settings]
+language = 语言
+category_interface = 界面
+category_timeline = 时间线
+category_export = 导出
+position = 时间线位置的显示方式
+position_timecode = 时间码 · 00:00:00
+position_frames = 帧号 · 30 帧
+clip_style = 片段显示方式
+clip_style_plain = 无缩略图
+clip_style_thumb = 单个缩略图
+clip_style_strip = 整段缩略图
+show_waveform = 显示音频波形
+snap = 吸附：播放头、片段边缘、标记点、刻度
+video_codec = 视频编码器
+codec_auto = 自动（默认 H.264，无可用时退回 MPEG-4）
+codec_openh264 = H.264 · OpenH264
+codec_mpeg4 = MPEG-4
+write_audio = 导出时包含音频（AAC 128k）
+on = 开
+off = 关
+ok = 确定
+cancel = 取消
+applied = 设置已保存
+
+[plugin]
+title = 插件
+hint = 管理并启用插件
+note = 该版本尚未加载插件，仅列出 Plugin 文件夹中的内容
+
+[script]
+title = 脚本
+hint = 管理并运行脚本
+note = 该版本尚未运行脚本，仅列出 Script 文件夹中的内容

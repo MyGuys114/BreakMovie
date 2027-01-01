@@ -1,0 +1,215 @@
+; Language/zh_TW.lang -- 繁體中文 翻譯
+; UTF-8 無 BOM、LF 行尾；一行一個鍵，註解獨占一行，禁止行內註解
+; 鍵名與 en.lang 對應；缺少的鍵依回退鏈顯示英文
+
+[meta]
+language = zh_TW
+name = 繁體中文
+version = 1
+fallback = en
+
+[ui]
+; File menu and the main window title area
+file = 檔案
+new = 新增
+open = 開啟
+import = 匯入
+export = 匯出
+save = 儲存
+save_as = 另存新檔
+close = 關閉
+exit = 結束
+recent_project = 最近開啟
+recent_empty = （空）
+; Edit menu
+edit = 編輯
+copy = 複製
+paste = 貼上
+cut = 剪下
+delete = 刪除
+split = 分割
+; View menu
+view = 檢視
+assets = 素材
+preview = 預覽
+properties = 屬性
+timeline = 時間軸
+reset_layout = 恢復預設版面配置
+; Utility and Help menus
+utility = 工具
+plugin = 外掛
+script = 腳本
+help = 說明
+about_title = 關於 BakerMovie
+how_to_use = 使用說明
+; Assets dock tabs
+media = 媒體
+effects = 特效
+transitions = 轉場
+others = 其他
+; Preview dock
+previous_frame = 上一個影格
+play_pause = 播放 / 暫停
+next_frame = 下一個影格
+time_zero = 00:00:00 / 00:00:00
+; Properties dock
+effect = 特效
+no_media_selected = 未選擇媒體
+; Track header buttons on the timeline
+track = 軌道 {0}
+track_hide = 隱
+track_lock = 鎖
+track_mute = 靜
+; Strings the old single-file UI calls translate() on (kept ready for re-hookup)
+ready = 就緒
+track_selected = 已選擇軌道 {0}
+; Status bar and labels filled in by code
+status_ready = 就緒
+status_loaded = 已載入：{name}
+status_track_selected = 已選擇軌道 {number}
+media_info = {name}  |  {width}x{height}  |  {fps:.2f} fps
+time_text = {current} / {total}
+frames_text = {current} 格 / {total} 格
+status_saved = 已儲存：{name}
+status_opened = 已開啟：{name}
+; Settings entry and language-switch notice
+settings = 設定
+status_language_changed = 介面語言已切換為 {name}
+status_exported = 已匯出 {name}，共 {frames} 影格
+status_export_cancelled = 匯出已取消，進度已保留
+status_new_project = 已建立新專案
+status_assets_removed = 已從素材庫移除 {count} 筆
+status_new_workspace = 已建立工作區：{name}
+
+[menu]
+; Context menus (timeline clip / track header / ruler and blank area / asset list)
+select_none = 取消選取
+undo = 復原
+redo = 重做
+rename_track = 重新命名軌道
+track_move_up = 上移軌道
+track_move_down = 下移軌道
+track_insert_above = 在上方插入軌道
+track_insert_below = 在下方插入軌道
+track_remove = 刪除這條軌道
+mute_track = 靜音軌道
+unmute_track = 取消靜音
+hide_track = 隱藏軌道
+show_track = 顯示軌道
+lock_track = 鎖定軌道
+unlock_track = 解除鎖定軌道
+marker_add = 在播放頭處新增標記
+marker_rename = 重新命名標記…
+marker_remove = 刪除這個標記
+marker_remove_nearest = 刪除最近的標記
+work_start = 將工作區起點設為播放頭
+work_end = 將工作區終點設為播放頭
+work_clear = 清除工作區
+clip_placeholder = 在此處新增佔位片段
+asset_import = 匯入媒體…
+asset_remove_selected = 從素材庫移除所選素材
+asset_to_timeline = 新增到時間軸
+asset_preview = 預覽
+asset_reveal = 開啟所在資料夾
+asset_remove = 從素材庫移除
+
+[dialog]
+about_title = 關於 BakerMovie
+credits = 2025 - 2026
+import_media = 匯入媒體
+filter_video = 影片與音訊 (*.mp4 *.avi *.mkv *.mov *.webm *.wav *.mp3 *.flac *.ogg *.m4a *.aac)
+filter_all = 所有檔案 (*)
+save_project = 儲存專案
+open_project = 開啟專案
+filter_project = BakerMovie 專案 (*.bkmpj)
+export_media = 匯出影片
+filter_export = MP4 影片 (*.mp4)
+export_progress = 正在匯出 {done} / {total}
+export_cancelling = 正在取消…
+settings_title = 設定
+cancel = 取消
+ok = 確定
+error_title = 發生錯誤
+error_oops = 操作未能完成
+copy_details = 複製詳細資料
+copied = 已複製
+marker_rename_title = 重新命名標記
+marker_rename_prompt = 標記名稱（留空表示不命名）
+exporting = 匯出中…
+audio_quality = 音訊品質
+audio_high = 高 · 192 kbps
+audio_medium = 中 · 128 kbps
+audio_low = 低 · 96 kbps
+advanced_todo = 進階設定（尚未實作）
+language_popup_title = 介面語言
+language_popup_text = 系統語言為 {locale}，該語言尚無翻譯，介面目前使用英文。\n變更方法：在「檔案 > 設定 > 介面」中選擇語言。
+new_title = 新增
+new_project = 新增專案（會清空時間軸）
+new_workspace = 新增工作區
+new_location = 位置
+new_browse = 選擇資料夾…
+new_folder_name = 資料夾名稱
+new_hint = 目前工作區：{path}
+render_title = 匯出設定
+render_output = 輸出
+render_browse = 瀏覽…
+render_quality = 品質
+render_width = 寬度
+render_height = 高度
+render_fps = 影格率
+render_format = 格式
+render_audio = 音訊
+render_estimate = 將匯出 {frames} 影格，約 {seconds:.1f} 秒
+render_bad_size = 寬度、高度與影格率必須為正整數\n原因：三項中有一項不是正整數\n處理：填入不小於 1 的整數後重新匯出
+render_bad_quality = 品質須在 0 到 100 之間
+plugin_empty = 該資料夾中沒有檔案
+plugin_scan = 重新掃描
+plugin_open = 開啟資料夾
+plugin_close = 關閉
+
+[error]
+open_media_failed = 無法開啟 {name}\n原因：{reason}\n處理：確認檔案是否仍存在，以及是否為 BakerMovie 可解碼的影片
+decoder_missing = 影片解碼器不可用，預覽與匯入已停用\n原因：{reason}\n處理：執行 ffmpeg_bridge/build_dll.bat 重新建置，或使用內建解碼器檔案的發佈版本
+import_media_failed = 無法新增 {name}\n原因：{reason}\n處理：選擇存在且可讀的影片檔案
+no_frame = 該檔案沒有可解碼的影片影格
+bad_frame = 解碼得到的影格尺寸不可用
+save_project_failed = 專案未能儲存\n原因：{reason}\n處理：選擇可寫入的資料夾後重新儲存。時間軸內容仍保留在記憶體中
+open_project_failed = 專案未能開啟\n原因：{reason}\n處理：確認該檔案是由目前或更新版本的 BakerMovie 儲存的專案
+new_workspace_failed = 工作區未能建立\n原因：{reason}\n處理：選擇可寫入的資料夾後重試
+new_no_location = 尚未選擇位置\n原因：位置為空，或該資料夾不存在\n處理：點擊「選擇資料夾…」按鈕，選擇一個已存在的資料夾
+export_failed = 影片未能匯出\n原因：{reason}\n處理：確認輸出資料夾可寫入後重新匯出。進度已保留，下次從停止處繼續
+
+[settings]
+language = 語言
+category_interface = 介面
+category_timeline = 時間軸
+category_export = 匯出
+position = 時間軸位置的顯示方式
+position_timecode = 時間碼 · 00:00:00
+position_frames = 影格編號 · 30 格
+clip_style = 片段顯示方式
+clip_style_plain = 沒有縮圖
+clip_style_thumb = 單一縮圖
+clip_style_strip = 整段縮圖
+show_waveform = 顯示音訊波形
+snap = 吸附：播放頭、片段邊緣、標記、刻度
+video_codec = 影片編碼器
+codec_auto = 自動（預設 H.264，無可用時退回 MPEG-4）
+codec_openh264 = H.264 · OpenH264
+codec_mpeg4 = MPEG-4
+write_audio = 匯出時包含音訊（AAC 128k）
+on = 開
+off = 關
+ok = 確定
+cancel = 取消
+applied = 設定已儲存
+
+[plugin]
+title = 外掛
+hint = 管理並啟用外掛
+note = 這個版本尚未載入外掛，僅列出 Plugin 資料夾中的內容
+
+[script]
+title = 腳本
+hint = 管理並執行腳本
+note = 這個版本尚未執行腳本，僅列出 Script 資料夾中的內容

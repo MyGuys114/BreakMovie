@@ -1,0 +1,11 @@
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 本地设置（语言、最近打开的工程，每台机器自己生成）
+Settings/settings.toml
+Settings/*.tmp
+
+# 导帧与断点文件
+*.frames
+*.frames.toml

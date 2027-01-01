@@ -1,0 +1,217 @@
+; Language/en.lang -- BakerMovie base language file; en is the base and it must exist
+; UTF-8 without BOM, LF line endings. One key per line: key = value.
+; A comment sits on its own line; inline comments are forbidden.
+; [ui] holds every string of the main window (menus, docks, tabs, buttons).
+; Keys are derived from the English source text by Language/qt_bridge.py.
+
+[meta]
+language = en
+name = English
+version = 1
+fallback = en
+
+[ui]
+; File menu and the main window title area
+file = File
+new = New
+open = Open
+import = Import
+export = Export
+save = Save
+save_as = Save As
+close = Close
+exit = Exit
+recent_project = Recent
+recent_empty = (empty)
+; Edit menu
+edit = Edit
+copy = Copy
+paste = Paste
+cut = Cut
+delete = Delete
+split = Split
+; View menu
+view = View
+assets = Assets
+preview = Preview
+properties = Properties
+timeline = Timeline
+reset_layout = Reset Layout
+; Utility and Help menus
+utility = Utility
+plugin = Plugin
+script = Script
+help = Help
+about_title = About BakerMovie
+how_to_use = How To Use
+; Assets dock tabs
+media = Media
+effects = Effects
+transitions = Transitions
+others = Others
+; Preview dock
+previous_frame = Previous frame
+play_pause = Play / Pause
+next_frame = Next frame
+time_zero = 00:00:00 / 00:00:00
+; Properties dock
+effect = Effect
+no_media_selected = No media selected.
+; Track header buttons on the timeline
+track = Track {0}
+track_hide = H
+track_lock = L
+track_mute = M
+; Strings the old single-file UI calls translate() on (kept ready for re-hookup)
+ready = Ready
+track_selected = Track {0} selected
+; Status bar and labels filled in by code
+status_ready = Ready
+status_loaded = Loaded {name}
+status_track_selected = Track {number} selected
+media_info = {name}  |  {width}x{height}  |  {fps:.2f} fps
+time_text = {current} / {total}
+frames_text = {current}f / {total}f
+status_saved = Saved {name}
+status_opened = Opened {name}
+; Settings entry and language-switch notice
+settings = Settings
+status_language_changed = Interface language is now {name}
+status_exported = Exported {name}, {frames} frames
+status_export_cancelled = Export cancelled. Progress is kept.
+status_new_project = New project created
+status_assets_removed = Removed {count} item(s) from the library
+status_new_workspace = Workspace created: {name}
+
+[menu]
+; Context menus (timeline clip / track header / ruler and blank area / asset list)
+select_none = Deselect
+undo = Undo
+redo = Redo
+rename_track = Rename track
+track_move_up = Move track up
+track_move_down = Move track down
+track_insert_above = Insert track above
+track_insert_below = Insert track below
+track_remove = Delete this track
+mute_track = Mute track
+unmute_track = Unmute track
+hide_track = Hide track
+show_track = Show track
+lock_track = Lock track
+unlock_track = Unlock track
+marker_add = Add marker at playhead
+marker_rename = Rename marker...
+marker_remove = Delete this marker
+marker_remove_nearest = Delete nearest marker
+work_start = Set work-area start to playhead
+work_end = Set work-area end to playhead
+work_clear = Clear work area
+clip_placeholder = Add placeholder clip here
+asset_import = Import media...
+asset_remove_selected = Remove selected from library
+asset_to_timeline = Add to timeline
+asset_preview = Preview
+asset_reveal = Open folder
+asset_remove = Remove from library
+
+[dialog]
+about_title = About BakerMovie
+credits = 2025 - 2026
+import_media = Import Media
+filter_video = Video and audio (*.mp4 *.avi *.mkv *.mov *.webm *.wav *.mp3 *.flac *.ogg *.m4a *.aac)
+filter_all = All files (*)
+save_project = Save Project
+open_project = Open Project
+filter_project = BakerMovie project (*.bkmpj)
+export_media = Export Video
+filter_export = MP4 video (*.mp4)
+export_progress = Exporting {done} / {total}
+export_cancelling = Cancelling...
+settings_title = Settings
+cancel = Cancel
+ok = OK
+error_title = Something went wrong
+error_oops = The operation could not be completed
+copy_details = Copy details
+copied = Copied
+marker_rename_title = Rename marker
+marker_rename_prompt = Marker name - leave empty for none
+exporting = Exporting...
+audio_quality = Audio quality
+audio_high = High - 192 kbps
+audio_medium = Medium - 128 kbps
+audio_low = Low - 96 kbps
+advanced_todo = Advanced settings (not built yet)
+language_popup_title = Interface language
+language_popup_text = The system language is {locale}, but there is no translation for it yet, so the interface is in English.\nTo change it: File > Settings > Interface.
+new_title = New
+new_project = New project (clear the timeline)
+new_workspace = New workspace
+new_location = Location
+new_browse = Choose folder...
+new_folder_name = Folder name
+new_hint = Current workspace: {path}
+render_title = Export settings
+render_output = Output
+render_browse = Browse...
+render_quality = Quality
+render_width = Width
+render_height = Height
+render_fps = fps
+render_format = Format
+render_audio = Audio
+render_estimate = Exports {frames} frames, about {seconds:.1f} s
+render_bad_size = Width, height and fps must be whole numbers\nWhat went wrong: one of the three is not a positive integer\nWhat to do: fill in 1 or more and export again
+render_bad_quality = Quality has to be between 0 and 100
+plugin_empty = No files in this folder
+plugin_scan = Rescan
+plugin_open = Open folder
+plugin_close = Close
+
+[error]
+open_media_failed = Cannot open {name}.\nWhat went wrong: {reason}\nWhat to do: check that the file still exists and that it is a video BakerMovie can decode.
+decoder_missing = The video decoder is unavailable, so preview and import are turned off.\nWhat went wrong: {reason}\nWhat to do: rebuild it with ffmpeg_bridge/build_dll.bat, or use the release package that ships the decoder files.
+import_media_failed = {name} could not be added.\nWhat went wrong: {reason}\nWhat to do: pick a video file that exists and is readable.
+no_frame = the file has no decodable video frame
+bad_frame = the decoded frame size is unusable
+save_project_failed = The project could not be saved.\nWhat went wrong: {reason}\nWhat to do: pick a folder you can write to, then save again. Your timeline is still in memory.
+open_project_failed = The project could not be opened.\nWhat went wrong: {reason}\nWhat to do: check that the file is a BakerMovie project written by this or a newer version.
+new_workspace_failed = The workspace could not be created.\nWhat went wrong: {reason}\nWhat to do: pick a folder you can write to and try again.
+new_no_location = No location chosen.\nWhat went wrong: the location is empty or the folder does not exist.\nWhat to do: use the Choose folder button to pick an existing folder.
+export_failed = The video could not be exported.\nWhat went wrong: {reason}\nWhat to do: check that the output folder can be written to, then export again. Progress is kept, so the next run continues where it stopped.
+
+[settings]
+language = Language
+category_interface = Interface
+category_timeline = Timeline
+category_export = Export
+position = How the timeline shows position
+position_timecode = Timecode - 00:00:00
+position_frames = Frames - 30f
+clip_style = Clip style
+clip_style_plain = No thumbnails
+clip_style_thumb = One thumbnail
+clip_style_strip = Thumbnails throughout
+show_waveform = Show audio waveform
+snap = Snap: playhead, clip edges, markers, ticks
+video_codec = Video codec
+codec_auto = Auto (H.264 by default, MPEG-4 as backup)
+codec_openh264 = H.264 - OpenH264
+codec_mpeg4 = MPEG-4
+write_audio = Include audio when exporting (AAC 128k)
+on = On
+off = Off
+ok = OK
+cancel = Cancel
+applied = Settings saved
+
+[plugin]
+title = Plugins
+hint = Manage and enable your plugins
+note = This build does not load plugins yet - it only lists what is in the Plugin folder.
+
+[script]
+title = Scripts
+hint = Manage and run scripts here.
+note = This build does not run scripts yet - it only lists what is in the Script folder.

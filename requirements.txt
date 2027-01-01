@@ -1,0 +1,10 @@
+# BakerMovie 运行时依赖：写死实测版本，不用 ">=" 掩盖版本差异
+# 实测环境：Python 3.11.5 / Windows / PySide6 6.11.1
+#
+# 许可说明：
+#   PySide6 的 METADATA 写的是 "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only"。
+#   本项目选 LGPL-3.0 分支（动态链接），与 MIT 兼容；不得改用 GPL 分支。
+PySide6==6.11.1
+
+# 说明：解码走 ffmpeg_bridge（自建 C++ DLL 加 FFmpeg 共享库，见 ffmpeg_bridge/README.md），
+# 不通过 pip 安装；设置文件读 TOML 用标准库 tomllib（Python 3.11 及以上），没有额外依赖。

@@ -1,0 +1,215 @@
+; Language/ja.lang -- 日本語
+; UTF-8 無 BOM・LF 改行；1 行 1 キー、コメントは行頭のみ（行末コメント禁止）
+; キー名は en.lang と対応；無いキーは英語へフォールバック
+
+[meta]
+language = ja
+name = 日本語
+version = 1
+fallback = en
+
+[ui]
+; ファイルメニューとウィンドウタイトル部分
+file = ファイル
+new = 新規
+open = 開く
+import = インポート
+export = エクスポート
+save = 保存
+save_as = 名前を付けて保存
+close = 閉じる
+exit = 終了
+recent_project = 最近のプロジェクト
+recent_empty = （なし）
+; 編集メニュー
+edit = 編集
+copy = コピー
+paste = 貼り付け
+cut = 切り取り
+delete = 削除
+split = 分割
+; 表示メニュー
+view = 表示
+assets = 素材
+preview = プレビュー
+properties = プロパティ
+timeline = タイムライン
+reset_layout = レイアウトを初期化
+; ツールメニューとヘルプメニュー
+utility = ツール
+plugin = プラグイン
+script = スクリプト
+help = ヘルプ
+about_title = BakerMovie について
+how_to_use = 使い方
+; 素材パネルのタブ
+media = メディア
+effects = エフェクト
+transitions = トランジション
+others = その他
+; プレビューパネル
+previous_frame = 1 フレーム戻る
+play_pause = 再生 / 一時停止
+next_frame = 1 フレーム進む
+time_zero = 00:00:00 / 00:00:00
+; プロパティパネル
+effect = エフェクト
+no_media_selected = メディアが選択されていません
+; トラックの既定名とトラックヘッダのボタン
+track = トラック {0}
+track_hide = 非
+track_lock = 録
+track_mute = 消
+; 旧単一ファイル UI の translate() が使っていた 2 項目
+ready = 準備完了
+track_selected = トラック {0} を選択しました
+; ステータスバーとコードから埋めるラベル
+status_ready = 準備完了
+status_loaded = 読み込み完了：{name}
+status_track_selected = トラック {number} を選択しました
+media_info = {name}  |  {width}x{height}  |  {fps:.2f} fps
+time_text = {current} / {total}
+frames_text = {current} フレーム / {total} フレーム
+status_saved = 保存しました：{name}
+status_opened = 開きました：{name}
+; 設定の入口と言語切り替えの通知
+settings = 設定
+status_language_changed = 表示言語を {name} に切り替えました
+status_exported = エクスポート完了：{name}、{frames} フレーム
+status_export_cancelled = エクスポートを中止しました（進捗は保存済み）
+status_new_project = 新しいプロジェクトを作成しました
+status_assets_removed = 素材ライブラリから {count} 件を削除しました
+status_new_workspace = ワークスペースを作成しました：{name}
+
+[menu]
+; 右クリックメニュー（タイムラインのクリップ / トラックヘッダ / ルーラーと空白 / 素材リスト）
+select_none = 選択を解除
+undo = 元に戻す
+redo = やり直し
+rename_track = トラック名を変更
+track_move_up = トラックを上へ移動
+track_move_down = トラックを下へ移動
+track_insert_above = 上にトラックを挿入
+track_insert_below = 下にトラックを挿入
+track_remove = このトラックを削除
+mute_track = トラックをミュート
+unmute_track = ミュートを解除
+hide_track = トラックを非表示
+show_track = トラックを表示
+lock_track = トラックをロック
+unlock_track = ロックを解除
+marker_add = 再生ヘッドにマーカーを追加
+marker_rename = マーカー名を変更…
+marker_remove = このマーカーを削除
+marker_remove_nearest = 一番近いマーカーを削除
+work_start = ワークエリアの開始点を再生ヘッドに設定
+work_end = ワークエリアの終了点を再生ヘッドに設定
+work_clear = ワークエリアをクリア
+clip_placeholder = ここにプレースホルダークリップを追加
+asset_import = メディアをインポート…
+asset_remove_selected = 選択した素材を削除
+asset_to_timeline = タイムラインに追加
+asset_preview = プレビュー
+asset_reveal = フォルダーを開く
+asset_remove = ライブラリから削除
+
+[dialog]
+about_title = BakerMovie について
+credits = 2025 - 2026
+import_media = メディアをインポート
+filter_video = 映像と音声 (*.mp4 *.avi *.mkv *.mov *.webm *.wav *.mp3 *.flac *.ogg *.m4a *.aac)
+filter_all = すべてのファイル (*)
+save_project = プロジェクトを保存
+open_project = プロジェクトを開く
+filter_project = BakerMovie プロジェクト (*.bkmpj)
+export_media = 映像をエクスポート
+filter_export = MP4 映像 (*.mp4)
+export_progress = エクスポート中 {done} / {total}
+export_cancelling = 中止しています…
+settings_title = 設定
+cancel = キャンセル
+ok = OK
+error_title = 問題が発生しました
+error_oops = 操作を完了できませんでした
+copy_details = 詳細をコピー
+copied = コピーしました
+marker_rename_title = マーカー名を変更
+marker_rename_prompt = マーカー名（空欄の場合は名前なし）
+exporting = エクスポート中…
+audio_quality = 音声品質
+audio_high = 高 · 192 kbps
+audio_medium = 中 · 128 kbps
+audio_low = 低 · 96 kbps
+advanced_todo = 詳細設定（未実装）
+language_popup_title = 表示言語
+language_popup_text = お使いのシステムは {locale} ですが、この言語の翻訳はまだありません。当面は英語で表示します\n言語を変えるには：ファイル > 設定 > インターフェース
+new_title = 新規
+new_project = 新規プロジェクト（タイムラインを空にします）
+new_workspace = 新規ワークスペース（プロジェクトと素材用のフォルダーを作成）
+new_location = 場所
+new_browse = フォルダーを選択…
+new_folder_name = フォルダー名
+new_hint = 現在のワークスペース：{path}
+render_title = エクスポート設定
+render_output = 出力先
+render_browse = 参照…
+render_quality = 品質
+render_width = 幅
+render_height = 高さ
+render_fps = フレームレート
+render_format = 形式
+render_audio = 音声
+render_estimate = {frames} フレームを出力します（約 {seconds:.1f} 秒）
+render_bad_size = 幅・高さ・フレームレートはすべて正の整数で入力してください\n原因：3 つのうち正の整数でないものがあります\n対処：1 以上の整数を入れてから、もう一度エクスポートしてください
+render_bad_quality = 品質は 0～100 の範囲で入力してください
+plugin_empty = このフォルダーにファイルはありません
+plugin_scan = 再スキャン
+plugin_open = フォルダーを開く
+plugin_close = 閉じる
+
+[error]
+open_media_failed = {name} を開けません\n原因：{reason}\n対処：ファイルが残っているか、BakerMovie がデコードできる映像かを確認してください
+decoder_missing = 映像デコーダーが使えないため、プレビューとインポートが止まりました\n原因：{reason}\n対処：ffmpeg_bridge/build_dll.bat をもう一度実行して再ビルドするか、デコーダーファイル同梱のリリースパッケージを使用してください
+import_media_failed = {name} を追加できません\n原因：{reason}\n対処：存在して読み込める映像ファイルに変えてください
+no_frame = このファイルからは 1 フレームも取り出せません
+bad_frame = 取り出したフレームのサイズが正しくありません
+save_project_failed = プロジェクトを保存できませんでした\n原因：{reason}\n対処：書き込み可能なフォルダーを選んで保存し直してください。タイムラインの内容はメモリに残っています
+open_project_failed = プロジェクトを開けません\n原因：{reason}\n対処：現在またはより新しいバージョンの BakerMovie が保存したプロジェクトファイルか確認してください
+new_workspace_failed = ワークスペースを作成できませんでした\n原因：{reason}\n対処：書き込み可能なフォルダーを選んで再試行してください
+new_no_location = 場所が選ばれていません\n原因：場所が空か、そのフォルダーが存在しません\n対処：「フォルダーを選択…」を押して、存在するフォルダーを選んでください
+export_failed = 映像をエクスポートできませんでした\n原因：{reason}\n対処：出力フォルダーに書き込めるか確認して、もう一度エクスポートしてください。進捗は残っているので、次は止まったところから続きます
+
+[settings]
+language = 言語
+category_interface = インターフェース
+category_timeline = タイムライン
+category_export = エクスポート
+position = タイムラインの位置の表示方法
+position_timecode = タイムコード · 00:00:00
+position_frames = フレーム番号 · 30 フレーム
+clip_style = クリップの表示
+clip_style_plain = サムネイルなし
+clip_style_thumb = サムネイル 1 枚
+clip_style_strip = 全体をサムネイル表示
+show_waveform = 音声波形を表示
+snap = スナップ：再生ヘッド、クリップの端、マーカー、目盛り
+video_codec = 映像エンコーダー
+codec_auto = 自動（既定は H.264、なければ MPEG-4 に切り替え）
+codec_openh264 = H.264 · OpenH264
+codec_mpeg4 = MPEG-4
+write_audio = エクスポート時に音声を含める（AAC 128k）
+on = オン
+off = オフ
+ok = OK
+cancel = キャンセル
+applied = 設定を保存しました
+
+[plugin]
+title = プラグイン
+hint = プラグインを管理して有効にする
+note = このバージョンはプラグインを読み込みません。Plugin フォルダーの内容のみ表示します
+
+[script]
+title = スクリプト
+hint = スクリプトを管理して実行する
+note = このバージョンはスクリプトを実行しません。Script フォルダーの内容のみ表示します
